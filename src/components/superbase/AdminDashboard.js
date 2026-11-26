@@ -137,6 +137,11 @@ export default function AdminDashboard() {
                 </div>
 
                 <div>
+                  <span className="font-semibold">Counrty:</span>
+                  <span className="ml-2">{selected.country || "-"}</span>
+                </div>
+
+                <div>
                   <span className="font-semibold">Services:</span>
                   <span className="ml-2">
                     {selected.service ? selected.service : ""}
